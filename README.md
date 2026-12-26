@@ -8,6 +8,7 @@ Sit in the minecart and ride through the song. It is played by real note blocks 
 
 - `demons_shot_minecart_ride.zip`: the world
 - `demons_shot_minecart_ride.schem`: the build as a schematic, for WorldEdit
+- `demons_shot_minecart_ride.nbs`: the song for Note Block Studio, with the same notes and timing as the ride
 
 ## Play
 
